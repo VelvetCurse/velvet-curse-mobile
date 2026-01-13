@@ -1,0 +1,3 @@
+[submodule "src/types-shared"]
+	path = src/types-shared
+	url = https://github.com/VelvetCurse/velvet-curse-types.git
